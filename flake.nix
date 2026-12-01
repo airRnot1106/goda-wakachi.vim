@@ -42,7 +42,7 @@
           plugin = goda-nix.lib.buildGodaPlugin pkgs {
             inherit version;
             src = ./.;
-            vendorHash = "sha256-SMDqfYvHqjQ7j0cnx30WTxgCd4UrE1dEo0sJRTFK71g=";
+            vendorHash = "sha256-wFpohnE4AdKgvrNYp0xCJqL5Odgyud6G+n3CtWPVd7A=";
           };
 
           # Only goda.vim and this plugin are loaded, with the motions on the
